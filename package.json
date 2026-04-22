@@ -1,0 +1,16 @@
+{
+  "name": "cat-profile",
+  "version": "1.0.0",
+  "description": "Random cat avatar and name generator",
+  "scripts": {
+    "test": "jest",
+    "start": "py -m http.server 8080"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}
